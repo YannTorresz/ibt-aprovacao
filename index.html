@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="https://public-frontend-cos.metadl.com/mgx/img/favicon.png" type="image/png">
+    <title>IBT TELECOM - Internet Fibra Óptica</title>
+    <link rel="stylesheet" href="./style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Header -->
+    <header id="header" class="header">
+        <div class="container">
+            <div class="header-content">
+                <!-- Logo -->
+                <button class="logo" onclick="scrollToSection('inicio')">
+                    <i class="fas fa-wifi"></i>
+                    <span>IBT TELECOM</span>
+                </button>
+
+                <!-- Menu Desktop -->
+                <nav class="nav-desktop">
+                    <button onclick="scrollToSection('inicio')">Início</button>
+                    <button onclick="scrollToSection('sobre')">Sobre</button>
+                    <button onclick="scrollToSection('planos')">Planos</button>
+                    <button onclick="scrollToSection('apps')">Aplicativos</button>
+                    <button onclick="scrollToSection('contato')">Contato</button>
+                    <button class="btn-client" onclick="window.open('https://ibttelecom.sgp.net.br/accounts/central/login', '_blank')">Central do Cliente</button>
+                </nav>
+
+                <!-- Redes Sociais Desktop -->
+                <div class="social-desktop">
+                    <a href="https://www.instagram.com/ibttelecom?igsh=MXJkc3g4OGdydG5lMA==" class="social-link instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="https://wa.me/558521806971?text=Olá!%20Gostaria%20de%20mais%20informações%20sobre%20os%20planos%20da%20IBT%20TELECOM." target="_blank" class="social-link whatsapp"><i class="fab fa-whatsapp"></i></a>
+                    <a href="https://maps.app.goo.gl/vyB7x8REFHbD1DzM8" target="_blank" class="social-link map-link"><i class="fas fa-map-marker-alt"></i></a>
+                </div>
+
+                <!-- Menu Mobile Button -->
+                <button class="menu-toggle" onclick="toggleMenu()">
+                    <i class="fas fa-bars" id="menu-icon"></i>
+                </button>
+            </div>
+
+            <!-- Menu Mobile -->
+            <div class="nav-mobile" id="nav-mobile">
+                <nav>
+                    <button onclick="scrollToSection('inicio')">Início</button>
+                    <button onclick="scrollToSection('sobre')">Sobre</button>
+                    <button onclick="scrollToSection('planos')">Planos</button>
+                    <button onclick="scrollToSection('apps')">Aplicativos</button>
+                    <button onclick="scrollToSection('contato')">Contato</button>
+                    <button class="btn-client" onclick="window.open('#', '_blank')">Central do Cliente</button>
+                </nav>
+                <div class="social-mobile">
+                    <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-facebook"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero">
+        <div class="hero-bg"></div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1>
+                        <span class="gradient-text">Internet</span><br>
+                        <span class="white-text">do Futuro</span>
+                    </h1>
+                    <p>Fibra óptica de alta performance para uma experiência digital sem limites. Velocidade real, estabilidade garantida.</p>
+                    
+                    <div class="features">
+                        <div class="feature">
+                            <i class="fas fa-bolt"></i>
+                            <span>Velocidade Garantida</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-shield-alt"></i>
+                            <span>Conexão Segura</span>
+                        </div>
+                    </div>
+
+                    <div class="hero-buttons">
+                        <button class="btn-primary" onclick="scrollToSection('planos')">
+                            Conhecer Planos
+                            <i class="fas fa-arrow-right"></i>
+                        </button>
+                        <button class="btn-secondary" onclick="handleWhatsApp()">
+                            Contratar Agora
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="sobre" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2>Por que escolher a <span class="gradient-text">IBT TELECOM</span>?</h2>
+                <p>Oferecemos muito mais que internet. Proporcionamos uma experiência digital completa com tecnologia de ponta e atendimento diferenciado.</p>
+            </div>
+
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <i class="fas fa-gamepad blue"></i>
+                    <h3>Gaming Sem Lag</h3>
+                    <p>Baixa latência e conexão estável para jogos online competitivos</p>
+                </div>
+                <div class="benefit-card">
+                    <i class="fas fa-play yellow"></i>
+                    <h3>Streaming 4K</h3>
+                    <p>Assista seus conteúdos favoritos em ultra definição</p>
+                </div>
+                <div class="benefit-card">
+                    <i class="fas fa-bolt blue"></i>
+                    <h3>Velocidade Real</h3>
+                    <p>Fibra óptica com velocidade garantida em contrato</p>
+                </div>
+            </div>
+
+            <div class="company-stats">
+                <div class="company-stat">
+                    <div class="stat-number blue">17 Anos</div>
+                    <div class="stat-label">No Mercado</div>
+                </div>
+                <div class="company-stat">
+                    <div class="stat-number yellow">125 Bairros</div>
+                    <div class="stat-label">Atendidas</div>
+                </div>
+                <div class="company-stat">
+                    <div class="stat-number blue">Tecnologia</div>
+                    <div class="stat-label">100% Fibra</div>
+                </div>
+                <div class="company-stat">
+                    <div class="stat-number yellow">Agilidade</div>
+                    <div class="stat-label">Suporte Técnico</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Plans Section -->
+    <section id="planos" class="plans">
+        <div class="container">
+            <div class="section-header">
+                <h2>Planos de <span class="gradient-text">Internet</span></h2>
+                <p>Escolha o plano ideal para sua necessidade. Fibra óptica com velocidade garantida e suporte especializado.</p>
+            </div>
+
+            <div class="plans-grid">
+                <div class="plan-card plan-modern">
+                    <div class="plan-top">
+                        <div class="plan-info">
+                            <span class="plan-category">IBT Telecom</span>
+                            <h3 class="plan-name">100 Megas</h3>
+                        </div>
+                        <div class="plan-image">
+                            <img src="./assets/roteador.png" alt="Plano Fibra">
+                        </div>
+                    </div>
+                    <div class="plan-benefits">
+                        <div class="benefit-item">
+                            <i class="fas fa-check"></i>
+                            <span>Download de 100 Mega</span>
+                        </div>
+                        <div class="benefit-item">
+                            <i class="fas fa-check"></i>
+                            <span>Upload de 50 Mega</span>
+                        </div>
+                    </div>
+                    <div class="plan-price-modern">
+                        <strong>R$ 55,90</strong> /mês  
+                    </div>
+                    <button class="btn-plan btn-modern" onclick="handleWhatsAppPlan('100 MEGA')">
+                        Contratar agora
+                    </button>
+                </div>
+
+                <div class="plan-card plan-modern">
+                    <div class="plan-top">
+                        <div class="plan-info">
+                            <span class="plan-category">IBT Telecom</span>
+                            <h3 class="plan-name">300 Megas</h3>
+                        </div>
+                        <div class="plan-image">
+                            <img src="./assets/celular.png" alt="Plano Fibra">
+                        </div>
+                    </div>
+                    <div class="plan-benefits">
+                        <div class="benefit-item">
+                            <i class="fas fa-check"></i>
+                            <span>Download de 300 Mega</span>
+                        </div>
+                        <div class="benefit-item">
+                            <i class="fas fa-check"></i>
+                            <span>Upload de 150 Mega</span>
+                        </div>
+                    </div>
+                    <div class="plan-price-modern">
+                        <strong>R$ 59,90</strong> /mês  
+                    </div>
+                    <button class="btn-plan btn-modern" onclick="handleWhatsAppPlan('300 MEGA')">
+                        Contratar agora
+                    </button>
+                </div>
+
+                <div class="plan-card plan-modern">
+                    <div class="plan-top">
+                        <div class="plan-info">
+                            <span class="plan-category">IBT Telecom</span>
+                            <h3 class="plan-name">500 Megas</h3>
+                        </div>
+                        <div class="plan-image">
+                            <img src="./assets/controle.png" alt="Plano Fibra">
+                        </div>
+                    </div>
+                    <div class="plan-benefits">
+                        <div class="benefit-item">
+                            <i class="fas fa-check"></i>
+                            <span>Download de 500 Mega</span>
+                        </div>
+                        <div class="benefit-item">
+                            <i class="fas fa-check"></i>
+                            <span>Upload de 250 Mega</span>
+                        </div>
+                    </div>
+                    <div class="plan-price-modern">
+                        <strong>R$ 69,90</strong> /mês  
+                    </div>
+                    <button class="btn-plan btn-modern" onclick="handleWhatsAppPlan('500 MEGA')">
+                        Contratar agora
+                    </button>
+                </div>
+
+                <div class="plan-card plan-modern">
+                    <div class="plan-top">
+                        <div class="plan-info">
+                            <span class="plan-category">IBT Telecom</span>
+                            <h3 class="plan-name">700 Megas</h3>
+                        </div>
+                        <div class="plan-image">
+                            <img src="./assets/game.png" alt="Plano Fibra">
+                        </div>
+                    </div>
+                    <div class="plan-benefits">
+                        <div class="benefit-item">
+                            <i class="fas fa-check"></i>
+                            <span>Download de 700 Mega</span>
+                        </div>
+                        <div class="benefit-item">
+                            <i class="fas fa-check"></i>
+                            <span>Upload de 350 Mega</span>
+                        </div>
+                    </div>
+                    <div class="plan-price-modern">
+                        <strong>R$ 79,90</strong> /mês  
+                    </div>
+                    <button class="btn-plan btn-modern" onclick="handleWhatsAppPlan('700 MEGA')">
+                        Contratar agora
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Streamings Section -->
+    <section id="apps" class="apps">
+        <div class="container">
+            <div class="section-header">
+                <h2><span class="gradient-text">Seus Streamings,</span> Sua Internet</h2>
+                <p>Centralize suas assinaturas de apps e streamings com a IBT TELECOM.</p>
+            </div>
+
+            <div class="plans-grid">
+                <div class="stream-card">
+                    <img class="stream-bg" src="./assets/deezer-bg.jpg" alt="Deezer">
+
+                    <div class="stream-overlay"></div>
+
+                    <div class="stream-content">
+                        <div class="stream-logo">
+                            <img src="./assets/deezer-logo.png" alt="Deezer">
+                        </div>
+
+                        <h3>Curta o Deezer com a IBT Telecom</h3>
+
+                        <p>
+                            Música sem limites, playlists personalizadas e podcasts para todos os momentos.
+                        </p>
+
+                        <div class="stream-plan-info">
+                            <span>📶 300 Mega</span>
+                            <span>💰 R$ 69,90/mês</span>
+                        </div>
+
+                        <button class="btn-plan btn-modern" onclick="handleWhatsAppPlan('300 MEGA + DEEZER')">
+                        Assinar agora
+                    </button>
+                    </div>
+                </div>
+
+                <div class="stream-card">
+                    <img class="stream-bg" src="./assets/disney-bg.jpeg" alt="Disney+">
+
+                    <div class="stream-overlay"></div>
+
+                    <div class="stream-content">
+                        <div class="stream-logo">
+                            <img src="./assets/disney-logo.png" alt="Disney+">
+                        </div>
+
+                        <h3>Tenha o conteúdo Disney+ com a IBT Telecom</h3>
+
+                        <p>
+                            Os maiores sucessos da Disney, Marvel, Star Wars e Pixar em um só lugar.
+                        </p>
+
+                        <div class="stream-plan-info">
+                            <span>📶 500 Mega</span>
+                            <span>💰 R$ 89,90/mês</span>
+                        </div>
+
+                        <button class="btn-plan btn-modern" onclick="handleWhatsAppPlan('500 MEGA + DISNEY')">
+                        Assinar agora
+                    </button>
+                    </div>
+                </div>
+                
+                <div class="stream-card">
+                    <img class="stream-bg" src="./assets/hbomax-bg.avif" alt="HBO Max">
+
+                    <div class="stream-overlay"></div>
+
+                    <div class="stream-content">
+                        <div class="stream-logo">
+                            <img src="./assets/hbomax-logo.png" alt="HBO Max">
+                        </div>
+
+                        <h3>Tenha o conteúdo HBO Max com a IBT Telecom</h3>
+
+                        <p>
+                            Filmes, séries, realities, esportes e muito mais conteúdos exclusivos.
+                        </p>
+
+                        <div class="stream-plan-info">
+                            <span>📶 700 Mega</span>
+                            <span>💰 R$ 99,90/mês</span>
+                        </div>
+
+                        <button class="btn-plan btn-modern" onclick="handleWhatsAppPlan('700 MEGA + MAX')">
+                        Assinar agora
+                    </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+        
+
+    <!-- Contact Section -->
+    <section id="contato" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2>Entre em <span class="gradient-text">Contato</span></h2>
+                <p>Nossa equipe está pronta para atender você. Escolha o canal de sua preferência.</p>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-card" onclick="window.open('https://wa.me/558521806971', '_blank')">
+                    <i class="fab fa-whatsapp green"></i>
+                    <h3>WhatsApp</h3>
+                    <p>(85) 2180-6971</p>
+                    <span>Atendimento rápido e direto</span>
+                </div>
+                <div class="contact-card" onclick="window.open('tel:+558521806971', '_blank')">
+                    <i class="fas fa-phone blue"></i>
+                    <h3>Telefone</h3>
+                    <p>(85) 2180-6971</p>
+                    <span>Central de atendimento</span>
+                </div>
+				<div class="contact-card" onclick="window.location.href = 'mailto:sac@ibttelecom.com.br'">
+					<i class="fas fa-envelope yellow"></i>
+					<h3>Email</h3>
+					<p>sac@ibttelecom</p>
+					<span>Suporte técnico e comercial</span>
+				</div>
+                <div class="contact-card" onclick="window.open('https://maps.app.goo.gl/tohuNCJxFjsv7w7R8', '_blank')">
+                    <i class="fas fa-map-marker-alt red"></i>
+                    <h3>Endereço</h3>
+                    <p>Av. Cel. Matos Dourado, 516</p>
+                    <span>Antônio Bezerra - Fortaleza/CE</span>
+                </div>
+				<div class="contact-card" onclick="window.open('https://ibttelecom.sgp.net.br/accounts/central/login?next=/central/home/', '_blank')">
+					<i class="fas fa-user-circle purple"></i>
+					<h3>Central do Assinante</h3>
+					<p>Acesse sua Conta Online</p>
+					<span>2ª Via, Contratos e Mais</span>
+				</div>
+				<div class="contact-card">
+					<i class="fas fa-headset orange"></i>
+					<h3>Suporte Técnico</h3>
+					<span>Seg-Sex: 8h-20h</span><br>
+					<span>Sáb: 8h-17h</span><br>
+					<span>Dom: 8h-18h</span>
+				</div>
+            </div>
+
+            <div class="contact-info">
+                <div class="location-info">
+                    <h3>Nossa Localização</h3>
+                    <div class="location-details">
+                        <div class="location-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <p><strong>Matriz</strong></p>
+                                <p>Av. Cel. Matos Dourado, 516 - Antônio Bezerra</p>
+                                <p>Fortaleza/CE - CEP: 60360-590</p>
+                            </div>
+                        </div>
+                        <button class="btn-map" onclick="window.open('https://maps.app.goo.gl/tohuNCJxFjsv7w7R8', '_blank')">
+                            Ver no Google Maps
+                        </button>
+                    </div>
+                </div>
+
+                <div class="schedule-info">
+                    <h3>Horários de Atendimento</h3>
+                    <div class="schedule-details">
+                        <div class="schedule-item">
+                            <h4>Atendimento Comercial</h4>
+                            <p>Segunda a Sexta: 08:00 às 18:00</p>
+                            <p>Sábado: Fechado</p>
+                            <p>Domingo: Fechado</p>
+                        </div>
+                        <div class="schedule-item">
+                            <h4>Atendimento Financeiro</h4>
+                            <p>Segunda a Sexta: 08:00 às 18:00</p>
+                            <p>Sábado: Fechado</p>
+                            <p>Domingo: Fechado</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="cta-final">
+                <h3>Pronto para ter a melhor internet da região?</h3>
+                <p>Entre em contato agora e descubra como podemos transformar sua experiência digital.</p>
+                <button class="btn-specialist" onclick="handleWhatsAppSpecialist()">
+                    Falar com Especialista
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <div class="logo-icon">
+                            <i class="fas fa-wifi"></i>
+                        </div>
+                        <span>IBT TELECOM</span>
+                    </div>
+                    <p>Conectando você ao futuro com tecnologia de fibra óptica de alta performance.</p>
+                    <div class="footer-social">
+                        <a href="https://www.instagram.com/ibttelecom?igsh=MXJkc3g4OGdydG5lMA==" class="social-link instagram"><i class="fab fa-instagram"></i></a>
+						<a href="https://wa.me/558521806971?text=Olá!%20Gostaria%20de%20mais%20informações%20sobre%20os%20planos%20da%20IBT%20TELECOM." target="_blank" class="social-link whatsapp"><i class="fab fa-whatsapp"></i></a>
+						<a href="https://maps.app.goo.gl/vyB7x8REFHbD1DzM8" target="_blank" class="social-link map-link"><i class="fas fa-map-marker-alt"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Links Rápidos</h3>
+                    <ul>
+                        <li><button onclick="scrollToSection('inicio')">Início</button></li>
+                        <li><button onclick="scrollToSection('sobre')">Sobre</button></li>
+                        <li><button onclick="scrollToSection('planos')">Planos</button></li>
+                        <li><button onclick="scrollToSection('apps')">Aplicativos</button></li>
+                        <li><button onclick="scrollToSection('contato')">Contato</button></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Nossos Planos</h3>
+                    <ul>
+                        <li>100 MEGA - R$ 55,90</li>
+                        <li>300 MEGA - R$ 59,90</li>
+                        <li class="popular-plan">500 MEGA - R$ 79,90 ⭐</li>
+                        <li>700 MEGA - R$ 89,90</li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Contato</h3>
+                    <div class="contact-info-footer">
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <span>(85) 2180-6971</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>sac@ibttelecom</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <p>Av. Cel. Matos Dourado, 516</p>
+                                <p>Antônio Bezerra - Fortaleza/CE</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <div class="footer-copyright">
+                    <p>© 2025 IBT TELECOM. Todos os direitos reservados.</p>
+                    <p>Conectando você com a melhor experiência em fibra óptica.</p>
+                </div>
+                <div class="footer-links">
+                    <button>Política de Privacidade</button>
+                    <button>Termos de Uso</button>
+                    <button>Suporte</button>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="./script.js"></script>
+</body>
+
+</html>
