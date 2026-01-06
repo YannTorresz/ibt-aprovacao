@@ -1613,6 +1613,10 @@ body {
         padding-top: 100px;
         min-height: auto;
         padding-bottom: 48px;
+		/* ADICIONE AS LINHAS ABAIXO: */
+        background-attachment: scroll; /* Faz a imagem rolar normalmente */
+        background-position: center center; /* Centraliza a imagem */
+        background-size: cover; /* Garante que cubra a área sem esticar */
     }
     
     .hero-text h1 {
@@ -1832,4 +1836,5 @@ body {
     .contact-card:active {
         transform: scale(0.98);
     }
+
 }
